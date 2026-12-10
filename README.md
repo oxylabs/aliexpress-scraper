@@ -14,6 +14,26 @@
 from AliExpress on a large scale. This short tutorial will show you how
 to scrape AliExpress with Oxylabs’ Scraper API.
 
+- [What is the AliExpress Scraper?](#what-is-the-aliexpress-scraper)
+- [How it works](#how-it-works)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
+- [Contacts](#contacts)
+
+## What is the AliExpress Scraper?
+
+AliExpress listing and product pages are rendered for a signed-in, located shopper and are
+heavily paginated, so a plain HTTP request rarely returns what a browser shows. The AliExpress
+Scraper is Oxylabs' Web API pointed at those pages: you send a URL or a search query, it handles
+proxy selection, rendering and retries, and returns the page or parsed fields.
+
+That means no proxy pool to manage and no browser fleet to keep patched — the request looks the
+same whether you pull one product or a category a day.
+
+> **About this guide:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. It is kept for customers who already use Web Scraper API. If you are new to Oxylabs, use [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=aliexpress-scraper&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=aliexpress-scraper&groupid=877) instead.
+
 ## How it works
 
 You can extract AliExpress data by sending a request to our API with
@@ -84,3 +104,58 @@ chat</u>](https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=
 [<u>email</u>](mailto:support@oxylabs.io).
 
 Also, check this tutorial on [pypi](https://pypi.org/project/ali-express-scraper/)
+
+## Practical use cases
+
+| Use case | What you collect |
+| --- | --- |
+| Price and discount tracking | Current price, original price and the discount on a SKU |
+| Catalogue monitoring | Titles, images and variants across a category |
+| Review mining | Ratings and review text for a product |
+| Seller comparison | The same item listed by different sellers |
+| Market entry research | What sells in a given category and at what price |
+| Stock signals | Availability over time, sampled on a schedule |
+
+## Why choose Oxylabs?
+
+- **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
+- **One of the largest proxy pools on the market:** 175M+ residential IPs across 195 countries, with country, city, state, ZIP, ASN and coordinate-level targeting.
+- **Output you can use:** Markdown, HTML, structured JSON or a screenshot, chosen per request.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=aliexpress-scraper&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### Do I need a proxy as well?
+
+No. Proxy selection is part of the request — that is the point of using the API rather than your own client.
+
+### Can I get parsed fields instead of HTML?
+
+Yes. The example returns HTML; the API can also return structured JSON for supported targets.
+
+### Does it handle pagination?
+
+Each request is one page. Loop over the page parameter to walk a category.
+
+### What about localised prices?
+
+Set the geo-location on the request so the page is fetched from the market you care about.
+
+### Is scraping AliExpress legal?
+
+Collecting public product data is generally permitted; the site's terms still apply. Take legal advice for a commercially important project.
+
+## Learn more
+
+- [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=aliexpress-scraper&groupid=877)
+- [All e-commerce targets](https://oxylabs.io/products/web-api/scrape/ecommerce/aliexpress?utm_source=github&utm_medium=referral&utm_content=aliexpress-scraper&groupid=877)
+- [Pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=aliexpress-scraper&groupid=877)
+- [Integrations and code examples](https://oxylabs.io/resources/integrations?utm_source=github&utm_medium=referral&utm_content=aliexpress-scraper&groupid=877)
+- [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=aliexpress-scraper&groupid=877)
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=aliexpress-scraper&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
