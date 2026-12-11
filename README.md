@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-[<u>AliExpress Scraper</u>](https://oxylabs.io/products/scraper-api/ecommerce/aliexpress?utm_source=github&utm_medium=referral&utm_content=aliexpress-scraper&groupid=877) is a tool designed to collect public product data
+[<u>AliExpress Scraper</u>](https://oxylabs.io/products/web-api/scrape/ecommerce/aliexpress?utm_source=github&utm_medium=referral&utm_content=aliexpress-scraper&groupid=877) is a tool designed to collect public product data
 from AliExpress on a large scale. This short tutorial will show you how
 to scrape AliExpress with Oxylabs’ Scraper API.
 
@@ -98,10 +98,7 @@ for more code samples.
 
 The data harvesting process is significantly easier with Oxylabs’
 AliExpress Scraper API. You can collect details such as pricing,
-reviews, product information, and other public data. If you have any
-questions, you can contact us via [<u>live
-chat</u>](https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=aliexpress-scraper&groupid=877) or
-[<u>email</u>](mailto:support@oxylabs.io).
+reviews, product information, and other public data.
 
 Also, check this tutorial on [pypi](https://pypi.org/project/ali-express-scraper/)
 
